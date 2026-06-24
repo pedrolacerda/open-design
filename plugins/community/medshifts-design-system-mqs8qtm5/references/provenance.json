@@ -1,0 +1,40 @@
+{
+  "candidateId": "5e80a11e-00c9-43ab-bfc9-f8f3cc3144ff",
+  "projectId": "ds-medshifts-is-a-platform-design-system",
+  "runId": "d38fbe44-5946-477f-a513-80707ced7be6",
+  "conversationId": "f2a3bbea-524f-436a-90b1-2e1a39cdfbb2",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782310255503
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6376,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4187,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3787,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 10718,
+      "copied": true
+    }
+  ]
+}
