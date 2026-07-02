@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "medshifts-design-system-mr44m7ie",
+  "title": "MedShifts Design System",
+  "version": "0.1.0",
+  "description": "--- name: medshifts-design-system description: Clean Clinical design system extracted from the MedShifts hospital shift-management product — teal accent, fixed four-color shift-state vocabulary, mono numerics, hairline s",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
